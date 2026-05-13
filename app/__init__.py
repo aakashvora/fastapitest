@@ -1,0 +1,2 @@
+"""Sample FastAPI project package."""
+
